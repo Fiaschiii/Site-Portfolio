@@ -20,29 +20,15 @@
   <style>
     /* Mesmas cores do site e do currículo */
     :root {
-      --fundo: #f5f7f5;
+      --fundo: #ffffff;
       --superficie: #ffffff;
       --texto: #18221c;
       --texto-suave: #4f5e55;
-      --linha: #d6ddd8;
+      --linha: #b7d3c1;
       --verde: #1d5c3b;
       --verde-claro: #e2efe6;
       --verde-texto-botao: #ffffff;
-      color-scheme: light;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --fundo: #0f1612;
-        --superficie: #16201a;
-        --texto: #e3ebe5;
-        --texto-suave: #a3b3a8;
-        --linha: #2a3830;
-        --verde: #6cc08f;
-        --verde-claro: #1d3326;
-        --verde-texto-botao: #0f1612;
-        color-scheme: dark;
-      }
+      color-scheme: only light; /* sempre branco, como o site */
     }
 
     * {
@@ -72,13 +58,13 @@
     }
 
     .foto {
-      width: 120px;
-      height: 120px;
+      width: 148px;
+      height: 148px;
       border-radius: 50%;
       object-fit: cover;
-      object-position: center 45%;
+      object-position: center;
       border: 4px solid var(--superficie);
-      box-shadow: 0 0 0 1px var(--linha);
+      box-shadow: 0 0 0 3px var(--verde);
       margin: 0 auto 1.25rem;
       display: block;
     }
@@ -166,8 +152,8 @@
 
 <body>
   <main class="cartao">
-    <img src="pasta_img_icon/img/foto_perfil_atualizada.jpg" alt="Foto de Miguel Fiaschi" class="foto" width="120"
-      height="120" />
+    <img src="pasta_img_icon/img/foto_perfil_atualizada.jpg" alt="Foto de Miguel Fiaschi" class="foto" width="148"
+      height="148" />
     <h1>Miguel Fiaschi</h1>
     <p class="cargo">Product Owner, análise de dados e desenvolvimento</p>
 
